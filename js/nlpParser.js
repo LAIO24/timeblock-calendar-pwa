@@ -264,7 +264,7 @@
     let finalDate = parsedDate;
     if (type === 'event') {
       finalDate = parsedDate || todayStr;
-    } else if (isInbox) {
+    } else if (isInbox || (forceTask && !parsedDate)) {
       finalDate = null;
     } else {
       finalDate = parsedDate || todayStr;

@@ -174,7 +174,7 @@
     CATEGORIES_KEY: 'timeflow_categories_v1',
     THEME_KEY: 'timeflow_theme_v1',
     GAS_URL_KEY: 'timeflow_gas_url_v1',
-    DEFAULT_GAS_URL: 'YOUR_GAS_WEB_APP_URL',
+    DEFAULT_GAS_URL: 'https://script.google.com/macros/s/AKfycbwuds7WzwF7L4kz6wm0-Nhm4vGbgefLnkkdwGM_an-aCxCoWANJ0ahxwk95dezkxdekzw/exec',
     SYNC_DEBOUNCE_MS: 800,
     TIMELINE_START_HOUR: 6,
     TIMELINE_END_HOUR: 24,

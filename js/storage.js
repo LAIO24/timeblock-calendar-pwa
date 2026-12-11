@@ -93,7 +93,9 @@
   function getGasUrl() {
     try {
       const saved = global.localStorage.getItem(Constants.GAS_URL_KEY);
-      if (saved && saved.trim()) return saved.trim();
+      if (saved && saved.trim() && !saved.includes('YOUR_GAS_WEB_APP_URL')) {
+        return saved.trim();
+      }
     } catch (e) {
       // Ignore storage restrictions
     }
@@ -115,10 +117,10 @@
 
   function isCloudConfigured(url) {
     const target = url !== undefined ? url : getGasUrl();
+    const trimmed = typeof target === 'string' ? target.trim() : '';
     return (
-      typeof target === 'string' &&
-      /^https?:\/\//i.test(target.trim()) &&
-      target.trim() !== Constants.DEFAULT_GAS_URL
+      /^https?:\/\//i.test(trimmed) &&
+      !trimmed.includes('YOUR_GAS_WEB_APP_URL')
     );
   }
 
